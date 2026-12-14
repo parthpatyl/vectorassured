@@ -1,0 +1,17 @@
+# VectorAssured
+
+> VectorAssured is an engineering change assurance platform for hardware teams in Space, Drones, Robotics, and Defense tech. It sits on top of existing PLM systems without replacing them.
+
+## Core Capabilities
+- **CAD & BOM Impact Propagation:** Traces engineering change orders across parent-child BOM links, structural load paths, thermal boundaries, and electrical interfaces.
+- **Physical Rule Checks & Stress–Strength Modelling:** Evaluates static yield, fatigue margin, natural frequency, and clearances from PLM data and supplier datasheets, calculating failure probability deltas.
+- **Human-Signed Release Records:** Approvers review plain-language evidence and apply password-reauthenticated e-signatures that freeze the active report bundle with an immutable audit trail.
+- **Isolated Deployment:** Single-tenant dedicated cloud VPC or on-premise installation, supporting hosted Claude or self-hosted models inside customer networks, with Microsoft Entra ID and Okta SSO.
+
+## Primary Sections
+- `/#console`: Interactive 3D CAD change-propagation model (simulated CR-0042, CR-0047, CR-0051, CR-0058 scenarios)
+- `/#risk`: Margin, failure probability, reach metrics, and interactive 5x5 risk matrix
+- `/#how`: Four-step change assurance workflow
+- `/#industries`: Hardware sector coverage (Space, Drones, Robotics, Defense tech)
+- `/#security`: Regulated deployment and audit controls
+- `/#pilot`: 12-week measured pilot onboarding (`founders@vectorassured.com`)

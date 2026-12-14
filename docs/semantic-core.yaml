@@ -1,0 +1,372 @@
+artifact_type: semantic_core
+generated_at: "2026-12-14T14:38:00Z"
+producer_skill: semantic-core-architect
+source_inputs:
+  - "https://www.vectorassured.com/ (observed via live browser scan, 2026-12-14)"
+  - "User project brief: website recreation, copy unslop, and Three.js visual revamp"
+privacy:
+  contains_secrets: false
+  contains_private_urls: false
+  contains_raw_ip_logs: false
+  contains_private_analytics: false
+  redaction_note: none
+site:
+  canonical_host: "https://www.vectorassured.com"
+  default_language: en
+  launch_languages:
+    - en
+  future_languages: []
+clusters:
+  - id: "engineering-change-assurance"
+    label: "Engineering change assurance & impact modelling"
+    primary_intent: commercial
+    audience: "VPs of Engineering, Chief Engineers, Configuration & Change Control Leads in hardware teams"
+    priority: P0
+    languages:
+      - en
+    queries:
+      - text: "engineering change assurance software"
+        locale: en-US
+        source: inferred
+        evidence:
+          - "observed: title 'VectorAssured — Engineering change assurance' on vectorassured.com"
+        metrics:
+          volume: unknown
+          difficulty: unknown
+          current_rank: unknown
+      - text: "engineering change impact analysis beyond PLM where-used"
+        locale: en-US
+        source: inferred
+        evidence:
+          - "observed: comparison table 'Where-used, plus CAD relationships' and 'Failed checks and missing approvals'"
+        metrics:
+          volume: unknown
+          difficulty: unknown
+          current_rank: unknown
+      - text: "hardware engineering change risk assessment tool"
+        locale: en-US
+        source: inferred
+        evidence:
+          - "observed: hero copy 'takes an engineering change apart, part by part, traces everything it touches and models the risk it carries'"
+        metrics:
+          volume: unknown
+          difficulty: unknown
+          current_rank: unknown
+    entities:
+      - id: "vectorassured-platform"
+        name: "VectorAssured"
+        type: SoftwareApplication
+        canonical_candidate_url: "https://www.vectorassured.com/"
+        evidence:
+          - "observed: site root and brand wordmark on vectorassured.com"
+      - id: "engineering-change-order"
+        name: "Engineering Change Request / Order (ECR/ECO)"
+        type: Topic
+        canonical_candidate_url: unknown
+        evidence:
+          - "observed: CR-0042 walkthrough and 'From change request to signed decision in four guided steps'"
+    topics:
+      - id: "plm-change-impact-propagation"
+        label: "CAD and BOM change impact propagation"
+        evidence:
+          - "observed: #console 6-step impact graph and 10-part assembly model"
+      - id: "automated-physical-rule-checks"
+        label: "Automated physical and datasheet rule checks"
+        evidence:
+          - "observed: 'Automatic rule checks' and static yield / fatigue margin checks"
+    unknown_metrics:
+      - search_volume
+      - keyword_difficulty
+      - current_rank
+      - conversion_rate
+    assumptions:
+      - "inferred: primary buyers search for ECO/ECR impact analysis and PLM risk overlays rather than replacing their PLM"
+    downstream_notes:
+      page_candidate: "homepage_or_pillar"
+      url_architecture_note: "Final URL and canonical policy belong to information-architecture-seo."
+
+  - id: "plm-risk-overlay"
+    label: "PLM risk overlay & non-destructive integration"
+    primary_intent: commercial
+    audience: "PLM Administrators, Engineering Operations, Quality & Release Managers"
+    priority: P0
+    languages:
+      - en
+    queries:
+      - text: "add risk modelling on top of existing PLM"
+        locale: en-US
+        source: inferred
+        evidence:
+          - "observed: section 'On top of your PLM, not instead of it' and FAQ 'Does VectorAssured replace our PLM?'"
+        metrics:
+          volume: unknown
+          difficulty: unknown
+          current_rank: unknown
+      - text: "PLM change workflow vs engineering risk analysis"
+        locale: en-US
+        source: inferred
+        evidence:
+          - "observed: 'Your PLM records who approved a change. Nobody models what it risks.'"
+        metrics:
+          volume: unknown
+          difficulty: unknown
+          current_rank: unknown
+      - text: "BOM and CAD export change impact connector"
+        locale: en-US
+        source: inferred
+        evidence:
+          - "observed: 'A live connector, or an import of bills of materials, documents and CAD from any PLM'"
+        metrics:
+          volume: unknown
+          difficulty: unknown
+          current_rank: unknown
+    entities:
+      - id: "plm-system-of-record"
+        name: "Product Lifecycle Management (PLM)"
+        type: Technology
+        canonical_candidate_url: unknown
+        evidence:
+          - "observed: FAQ 'Your PLM stays the system of record'"
+    topics:
+      - id: "plm-connector-and-import"
+        label: "Read-only PLM connectors and BOM/CAD file imports"
+        evidence:
+          - "observed: 'Nothing in your PLM is changed'"
+    unknown_metrics:
+      - search_volume
+      - keyword_difficulty
+      - current_rank
+    assumptions:
+      - "inferred: named PLM systems are intentionally omitted on the public site until connector list is published"
+    downstream_notes:
+      page_candidate: "integration_overview_or_pillar"
+      url_architecture_note: "Final URL and canonical policy belong to information-architecture-seo."
+
+  - id: "stress-strength-fatigue-risk-modelling"
+    label: "Stress-strength & fatigue failure probability modelling"
+    primary_intent: informational
+    audience: "Mechanical Engineers, Reliability Engineers, Structural & Systems Leads"
+    priority: P1
+    languages:
+      - en
+    queries:
+      - text: "stress strength interference failure probability engineering change"
+        locale: en-US
+        source: inferred
+        evidence:
+          - "observed: 'STRESS–STRENGTH MODEL: β 2.39 · P(failure) 8.5 × 10⁻³ · before the change 6.9 × 10⁻⁴ · 12× higher'"
+        metrics:
+          volume: unknown
+          difficulty: unknown
+          current_rank: unknown
+      - text: "engineering change risk matrix likelihood severity parts"
+        locale: en-US
+        source: inferred
+        evidence:
+          - "observed: #matrix 5x5 Severity vs Likelihood interactive matrix"
+        metrics:
+          volume: unknown
+          difficulty: unknown
+          current_rank: unknown
+    entities:
+      - id: "stress-strength-model"
+        name: "Stress-Strength Reliability Model"
+        type: Technology
+        canonical_candidate_url: unknown
+        evidence:
+          - "observed: #risk section 'from a stress–strength model of load and fatigue strength'"
+    topics:
+      - id: "weibull-beta-and-margin-checks"
+        label: "Fatigue margin and failure probability delta per change"
+        evidence:
+          - "observed: 'Fatigue margin at 180 Hz: 1.38, required 1.50' and 'Static yield: 503 MPa vs 160 MPa peak'"
+    unknown_metrics:
+      - search_volume
+      - keyword_difficulty
+      - current_rank
+    assumptions:
+      - "inferred: engineers evaluate credibility via transparent physics assumptions and traceable datasheet citations"
+    downstream_notes:
+      page_candidate: "methodology_or_risk_model_page"
+      url_architecture_note: "Final URL and canonical policy belong to information-architecture-seo."
+
+  - id: "regulated-hardware-industries"
+    label: "Regulated hardware industries (Space, Drones, Robotics, Defense)"
+    primary_intent: commercial
+    audience: "Aerospace, UAV/Drone, Robotics, and Defense Hardware Engineering Organizations"
+    priority: P1
+    languages:
+      - en
+    queries:
+      - text: "engineering change management for space flight hardware"
+        locale: en-US
+        source: inferred
+        evidence:
+          - "observed: Space card 'Flight hardware with tight margins and thermal limits, and reviews that must show their evidence'"
+        metrics:
+          volume: unknown
+          difficulty: unknown
+          current_rank: unknown
+      - text: "drone fleet hardware revision impact tracking"
+        locale: en-US
+        source: inferred
+        evidence:
+          - "observed: Drones card 'Fast design cycles and frequent component swaps, each one modelled before it reaches the fleet'"
+        metrics:
+          volume: unknown
+          difficulty: unknown
+          current_rank: unknown
+      - text: "defense hardware e-signed change control on premise"
+        locale: en-US
+        source: inferred
+        evidence:
+          - "observed: Defense tech card 'Traceable, e-signed decisions, an on-premise option and AI that can run inside your own network'"
+        metrics:
+          volume: unknown
+          difficulty: unknown
+          current_rank: unknown
+    entities:
+      - id: "space-hardware-sector"
+        name: "Space Flight Hardware"
+        type: Topic
+        canonical_candidate_url: unknown
+        evidence:
+          - "observed: Industries section card 1"
+      - id: "drone-uav-sector"
+        name: "Drones & UAV Fleets"
+        type: Topic
+        canonical_candidate_url: unknown
+        evidence:
+          - "observed: Industries section card 2"
+      - id: "robotics-sector"
+        name: "Robotics"
+        type: Topic
+        canonical_candidate_url: unknown
+        evidence:
+          - "observed: Industries section card 3"
+      - id: "defense-tech-sector"
+        name: "Defense Tech"
+        type: Topic
+        canonical_candidate_url: unknown
+        evidence:
+          - "observed: Industries section card 4"
+    topics:
+      - id: "sector-specific-change-assurance"
+        label: "High-consequence hardware change verification"
+        evidence:
+          - "observed: 'For hardware where a wrong part is not an option'"
+    unknown_metrics:
+      - search_volume
+      - keyword_difficulty
+      - current_rank
+    assumptions:
+      - "inferred: each vertical searches by its domain failure mode (thermal/flight margins, fleet swaps, multi-disciplinary BOMs, on-prem traceability)"
+    downstream_notes:
+      page_candidate: "industry_vertical_pages"
+      url_architecture_note: "Final URL and canonical policy belong to information-architecture-seo."
+
+  - id: "security-deployment-and-esignature"
+    label: "Isolated deployment, self-hosted AI, audit trail & e-signatures"
+    primary_intent: support
+    audience: "CISOs, ITAR/Regulated Compliance Officers, Enterprise Security & IT Teams"
+    priority: P1
+    languages:
+      - en
+    queries:
+      - text: "on-premise engineering change review AI self-hosted"
+        locale: en-US
+        source: inferred
+        evidence:
+          - "observed: Security item 'Your AI, or ours. Use our hosted Claude connection, or your own self-hosted model so nothing leaves your network.'"
+        metrics:
+          volume: unknown
+          difficulty: unknown
+          current_rank: unknown
+      - text: "e-signature frozen engineering change evidence audit trail"
+        locale: en-US
+        source: inferred
+        evidence:
+          - "observed: Security items 'Full audit trail' and 'E-signatures'"
+        metrics:
+          volume: unknown
+          difficulty: unknown
+          current_rank: unknown
+    entities:
+      - id: "microsoft-entra-id"
+        name: "Microsoft Entra ID"
+        type: Technology
+        canonical_candidate_url: unknown
+        evidence:
+          - "observed: Security section 'Microsoft Entra ID and Okta, set up as part of the pilot programme'"
+      - id: "okta-sso"
+        name: "Okta"
+        type: Technology
+        canonical_candidate_url: unknown
+        evidence:
+          - "observed: Security section SSO item"
+    topics:
+      - id: "single-tenant-isolation"
+        label: "Single-tenant isolated cloud and on-premise deployment"
+        evidence:
+          - "observed: 'Each customer gets its own installation, never shared with anyone else'"
+      - id: "human-in-the-loop-esignature"
+        label: "Human-approved e-signatures with frozen report snapshots"
+        evidence:
+          - "observed: FAQ 'Can the AI make the decision on its own?' -> 'No... a named person reviews the evidence and signs every approval.'"
+    unknown_metrics:
+      - search_volume
+      - keyword_difficulty
+      - current_rank
+    assumptions:
+      - "inferred: defense and aerospace teams require zero external data egress and clear human accountability before pilot approval"
+    downstream_notes:
+      page_candidate: "security_architecture_page"
+      url_architecture_note: "Final URL and canonical policy belong to information-architecture-seo."
+
+  - id: "vectorassured-pilot-and-brand"
+    label: "VectorAssured brand, demo & 12-week pilot programme"
+    primary_intent: transactional
+    audience: "Hardware Engineering Leaders evaluating a 12-week pilot"
+    priority: P0
+    languages:
+      - en
+    queries:
+      - text: "VectorAssured"
+        locale: en-US
+        source: observed
+        evidence:
+          - "observed: brand wordmark and canonical domain vectorassured.com"
+        metrics:
+          volume: unknown
+          difficulty: unknown
+          current_rank: unknown
+      - text: "VectorAssured 12 week pilot demo"
+        locale: en-US
+        source: inferred
+        evidence:
+          - "observed: #pilot section 'Run it on your real changes for 12 weeks' and 'Request a demo'"
+        metrics:
+          volume: unknown
+          difficulty: unknown
+          current_rank: unknown
+    entities:
+      - id: "vectorassured-org"
+        name: "VectorAssured"
+        type: Organization
+        canonical_candidate_url: "https://www.vectorassured.com/"
+        evidence:
+          - "observed: footer 'VectorAssured · founders@vectorassured.com · © 2026'"
+    topics:
+      - id: "twelve-week-engineering-pilot"
+        label: "12-week measured PLM pilot programme"
+        evidence:
+          - "observed: 'Setup on your PLM or your exports, Cloud or on-premise installation, Training for engineers and approvers, Hours saved, measured per change'"
+    unknown_metrics:
+      - search_volume
+      - keyword_difficulty
+      - current_rank
+    assumptions:
+      - "inferred: conversion intent requires an inline structured request form in addition to founders@vectorassured.com"
+    downstream_notes:
+      page_candidate: "pilot_or_contact_section"
+      url_architecture_note: "Final URL and canonical policy belong to information-architecture-seo."

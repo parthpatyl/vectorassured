@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VectorAssured — Engineering change assurance</title>
+    <meta
+      name="description"
+      content="VectorAssured breaks down an engineering change part by part, traces every load path and interface it touches, models failure risk, and freezes an e-signed evidence record on top of your existing PLM."
+    />
+    <link rel="canonical" href="https://www.vectorassured.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="VectorAssured — Engineering change assurance" />
+    <meta
+      property="og:description"
+      content="See what a change breaks before it ships. CAD/BOM impact propagation, physical rule checks, stress–strength failure modelling, and e-signed release records."
+    />
+    <meta property="og:url" content="https://www.vectorassured.com/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="VectorAssured — Engineering change assurance" />
+    <meta
+      name="twitter:description"
+      content="Model engineering change impact, physical margins, and failure probability before release — without replacing your PLM."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230f172a'/%3E%3Cpath d='M7 9l9 15 9-15' stroke='%23ffffff' stroke-width='2.8' fill='none' stroke-linecap='square' stroke-linejoin='miter'/%3E%3Crect x='14' y='9' width='4' height='4' fill='%231d4ed8'/%3E%3C/svg%3E"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "name": "VectorAssured",
+            "url": "https://www.vectorassured.com/",
+            "email": "founders@vectorassured.com"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "VectorAssured Engineering Assurance Platform",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Cloud, On-Premise Linux",
+            "description": "Engineering change impact propagation, automated physical rule checks, stress-strength failure probability modelling, and e-signed release evidence layered on top of existing PLM systems."
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Does VectorAssured replace our PLM?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Windchill, Arena, Teamcenter, or your existing PDM remains the system of record. VectorAssured reads exports or connects via read-only API and layers the physical impact graph, rule checks, and frozen evidence record on top."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which PLM systems and CAD formats do you support?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Any PLM that exports multi-level CSV/Excel BOMs, PDF datasheets, and STEP AP242 assemblies works on day one. Live read-only connectors for Arena, Windchill, and SolidWorks PDM are deployed during pilot onboarding."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Where do the failure probability and margin numbers come from?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "From deterministic engineering rules and stress-strength interference equations parameterized by your load cases, alloy tempers, and vendor datasheets. Every calculated factor displays its inputs, units, and source clause."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can the AI approve or reject an engineering change on its own?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Never. Language models only extract tolerances, materials, and deltas from PDFs and ECR notes; deterministic rules compute margins, and a named human reviewer verifies the cited evidence and enters their password to sign."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Where does our CAD and datasheet data go?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Into a dedicated, single-tenant installation inside your own cloud VPC or on your on-premise servers. Air-gapped deployments send zero outbound requests."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

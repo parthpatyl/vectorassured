@@ -1,0 +1,24 @@
+{
+  "name": "vectorassured",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "optimize:model": "npx @gltf-transform/cli optimize public/models/drone.raw.glb public/models/drone.glb --compress meshopt --texture-compress webp --texture-size 1024"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@types/three": "^0.187.0",
+    "animejs": "^5.0.1",
+    "three": "^0.187.0"
+  }
+}

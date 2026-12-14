@@ -1,0 +1,179 @@
+artifact_type: entity_topic_map
+generated_at: "2026-12-14T14:38:00Z"
+producer_skill: semantic-core-architect
+source_inputs:
+  - "https://www.vectorassured.com/ (observed via live browser scan, 2026-12-14)"
+privacy:
+  contains_secrets: false
+  contains_private_urls: false
+  contains_raw_ip_logs: false
+  contains_private_analytics: false
+  redaction_note: none
+entities:
+  - id: "vectorassured-org"
+    name: "VectorAssured"
+    type: Organization
+    canonical_candidate_url: "https://www.vectorassured.com/"
+    same_as: []
+    evidence:
+      - "observed: brand header, footer, mailto:founders@vectorassured.com"
+  - id: "vectorassured-platform"
+    name: "VectorAssured Engineering Assurance Platform"
+    type: SoftwareApplication
+    canonical_candidate_url: "https://www.vectorassured.com/"
+    same_as: []
+    evidence:
+      - "observed: Hero badge 'Engineering assurance platform' and live 3D console"
+  - id: "plm-system-of-record"
+    name: "PLM (System of Record)"
+    type: Technology
+    canonical_candidate_url: unknown
+    same_as: []
+    evidence:
+      - "observed: FAQ 'Your PLM stays the system of record'"
+  - id: "stress-strength-model"
+    name: "Stress-Strength Reliability Model"
+    type: Technology
+    canonical_candidate_url: unknown
+    same_as: []
+    evidence:
+      - "observed: #console and #risk model readout (Weibull beta, P(failure) delta)"
+  - id: "microsoft-entra-id"
+    name: "Microsoft Entra ID"
+    type: Technology
+    canonical_candidate_url: unknown
+    same_as: []
+    evidence:
+      - "observed: Security and deployment SSO list"
+  - id: "okta-sso"
+    name: "Okta"
+    type: Technology
+    canonical_candidate_url: unknown
+    same_as: []
+    evidence:
+      - "observed: Security and deployment SSO list"
+  - id: "space-hardware-sector"
+    name: "Space"
+    type: Topic
+    canonical_candidate_url: unknown
+    same_as: []
+    evidence:
+      - "observed: #industries card"
+  - id: "drone-uav-sector"
+    name: "Drones"
+    type: Topic
+    canonical_candidate_url: unknown
+    same_as: []
+    evidence:
+      - "observed: #industries card and CR-0042 drone assembly model"
+  - id: "robotics-sector"
+    name: "Robotics"
+    type: Topic
+    canonical_candidate_url: unknown
+    same_as: []
+    evidence:
+      - "observed: #industries card"
+  - id: "defense-tech-sector"
+    name: "Defense tech"
+    type: Topic
+    canonical_candidate_url: unknown
+    same_as: []
+    evidence:
+      - "observed: #industries card"
+
+topics:
+  - id: "engineering-change-impact-analysis"
+    label: "CAD & BOM Engineering Change Impact Analysis"
+    canonical_candidate_url: unknown
+    related_entities:
+      - "vectorassured-platform"
+      - "plm-system-of-record"
+    evidence:
+      - "observed: #console 6-step impact propagation and #how 4-step workflow"
+  - id: "fatigue-and-stress-strength-risk"
+    label: "Physical Rule Checks & Stress-Strength Risk Scoring"
+    canonical_candidate_url: unknown
+    related_entities:
+      - "vectorassured-platform"
+      - "stress-strength-model"
+    evidence:
+      - "observed: #risk stat cards, #matrix 5x5 grid, CR-0042 motor mount bracket checks"
+  - id: "isolated-deployment-and-esignature"
+    label: "Single-Tenant Isolation, Self-Hosted AI & E-Signature Freeze"
+    canonical_candidate_url: unknown
+    related_entities:
+      - "vectorassured-platform"
+      - "microsoft-entra-id"
+      - "okta-sso"
+      - "defense-tech-sector"
+    evidence:
+      - "observed: Security and deployment section and FAQ items 4-5"
+  - id: "twelve-week-pilot-programme"
+    label: "12-Week Measured Engineering Pilot"
+    canonical_candidate_url: unknown
+    related_entities:
+      - "vectorassured-org"
+      - "vectorassured-platform"
+    evidence:
+      - "observed: #pilot section"
+
+relationships:
+  - source: "vectorassured-org"
+    predicate: "develops"
+    target: "vectorassured-platform"
+    evidence:
+      - "observed: site header and footer"
+  - source: "vectorassured-platform"
+    predicate: "integrates_read_only_with"
+    target: "plm-system-of-record"
+    evidence:
+      - "observed: 'Nothing in your PLM is changed'"
+  - source: "vectorassured-platform"
+    predicate: "computes"
+    target: "stress-strength-model"
+    evidence:
+      - "observed: 'modelled failure probability'"
+  - source: "vectorassured-platform"
+    predicate: "supports_sso_with"
+    target: "microsoft-entra-id"
+    evidence:
+      - "observed: Security section"
+  - source: "vectorassured-platform"
+    predicate: "supports_sso_with"
+    target: "okta-sso"
+    evidence:
+      - "observed: Security section"
+  - source: "vectorassured-platform"
+    predicate: "serves"
+    target: "space-hardware-sector"
+    evidence:
+      - "observed: #industries"
+  - source: "vectorassured-platform"
+    predicate: "serves"
+    target: "drone-uav-sector"
+    evidence:
+      - "observed: #industries"
+  - source: "vectorassured-platform"
+    predicate: "serves"
+    target: "robotics-sector"
+    evidence:
+      - "observed: #industries"
+  - source: "vectorassured-platform"
+    predicate: "serves"
+    target: "defense-tech-sector"
+    evidence:
+      - "observed: #industries"
+
+gaps:
+  - id: "gap-search-demand-metrics"
+    description: "No Google Search Console, keyword tool, or server access log data was provided; all search_volume, keyword_difficulty, and current_rank values are marked unknown."
+    blocks_final_architecture: false
+  - id: "gap-supported-plm-list"
+    description: "The live site references 'a growing list of systems' without naming specific PLM connectors (e.g., Windchill, Teamcenter, Arena, Aras, Duro). Needs user confirmation before publishing connector-specific pages."
+    blocks_final_architecture: false
+  - id: "gap-compliance-certifications"
+    description: "Security copy describes architectural controls (isolated install, on-prem, self-hosted LLM, Entra/Okta, e-signatures) without stating formal certifications (SOC 2, ISO 27001, ITAR/FedRAMP). Do not invent certification claims."
+    blocks_final_architecture: false
+  - id: "gap-pilot-year-consistency"
+    description: "Live site currently states 'working with a small number of hardware teams in 2027' alongside '© 2026'. Confirm whether active pilot intake is 2026/2027 or evergreen."
+    blocks_final_architecture: false

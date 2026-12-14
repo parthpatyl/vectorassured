@@ -1,0 +1,61 @@
+DISCLOSURE — VectorAssured Website Provenance
+=============================================
+
+Project: VectorAssured (https://www.vectorassured.com/ recreation & enhancement)
+Contact: founders@vectorassured.com
+Repository URL: https://github.com/parthpatyl/vectorassured
+
+Authorship & Workflow Policy
+----------------------------
+- All architectural decisions, visual direction, copy scope, and feature approvals are directed by the project author/owner.
+- No "handwritten" or "human-authored" claim is made on the public website unless explicitly confirmed by the author and supported by version-control history.
+
+AI-Assisted Files (Generated with Antigravity AI under Author Direction)
+------------------------------------------------------------------------
+- index.html
+- package.json
+- vitest.config.ts
+- CLAUDE.md
+- CHANGELOG
+- DISCLOSURE
+- src/main.ts
+- src/style.css
+- src/data/scenarios.ts
+- src/state/consoleState.ts
+- src/motion/animations.ts
+- src/components/icons.ts
+- src/components/impactGraph.ts
+- src/components/stressChart.ts
+- src/three/buildCadDrone.ts
+- src/three/cadGeometry.ts
+- src/three/droneAssembly.ts
+- src/three/gltfDroneLoader.ts
+- src/three/pbrMaterials.ts
+- src/three/scrollCamera.ts
+- src/three/shaders.ts
+- public/_headers
+- public/llms.txt
+- public/robots.txt
+- public/sitemap.xml
+- public/models/manifest.json
+- tests/consoleState.test.ts
+- tests/droneUpgrade.test.ts
+- tests/motionController.test.ts
+- tests/pilotFormAndSecurity.test.ts
+- docs/proposal.md
+- docs/design.md
+- docs/optimization-checklist.md
+- docs/semantic-core.yaml
+- docs/entity-topic-map.yaml
+- docs/ia-handoff.md
+- docs/specs/ui-ux-motion/spec.md
+
+Scaffold / Unmodified / External Assets
+---------------------------------------
+- tsconfig.json (Vite TypeScript starter)
+- Removed in Step 3 (unused Vite starter assets): src/assets/hero.png, src/assets/typescript.svg, src/assets/vite.svg, public/favicon.svg, public/icons.svg
+- docs/audit-pdf-design.md, docs/audit-pdf-proposal.md, docs/live-site-company-audit.md, docs/live-site-scraped-content.md, docs/VectorAssured-Company-Product-Intelligence-Report.*, docs/VectorAssured-Live-Site-Company-Audit.pdf, docs/specs/audit-pdf/spec.md, scripts/build_audit_pdf.py, scripts/test_audit_pdf.py (pre-existing workspace audit artifacts)
+
+Author-Edited / Rewritten by Hand
+---------------------------------
+- None recorded yet (update this section whenever files are edited or rewritten manually by the author).
